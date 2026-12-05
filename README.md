@@ -1,6 +1,6 @@
-I work on projects to learn how AI agents behave: what an agent is allowed to do, how a person can check what it's about to do, what it's allowed to remember, and how to measure whether it knows.
+I build tools to learn how AI agents behave: what an agent may do, how a person can check an action before it runs, what it may remember, and whether it can say what its next action will do. I also build study tools, such as a visual guide to wine for the WSET Level 3 exam.
 
-Everything here is MIT-licensed and most of it has tests that run on every push. The READMEs say what doesn't work yet: the benchmark below has only been run on two small models, not a large hosted one, and the Magic 8 Ball is safer than asking the model directly but not smarter.
+Everything is MIT-licensed, most of it is tested on every push, and each README says what doesn't work yet.
 
 ---
 
