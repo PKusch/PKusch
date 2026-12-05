@@ -1,4 +1,4 @@
-Mostly small tools for keeping AI agents in check: see what an agent is about to do, approve what it remembers, and test whether it knows what its next step will do. Also a wine study app, a Magic 8 Ball and a few toys.
+Tools for keeping AI agents in check, and a few side projects.
 
 Everything is MIT-licensed, and each README says what doesn't work yet.
 
