@@ -1,6 +1,6 @@
-Most of my work here keeps a person in charge of AI agents: seeing what a tool call will do before it runs, approving what an agent remembers, setting what it may do without asking, and testing whether it can say what its next action will do. Alongside those are a Magic 8 Ball that answers only when a small model is sure, a skills-matching engine built at a hackathon, a visual study guide for the WSET Level 3 wine exam, and a few small toys.
+Mostly small tools for keeping AI agents in check: see what an agent is about to do, approve what it remembers, and test whether it knows what its next step will do. Also a wine study app, a Magic 8 Ball and a few toys.
 
-Everything is MIT-licensed, most of it is tested on every push, and each README says what doesn't work yet.
+Everything is MIT-licensed, and each README says what doesn't work yet.
 
 ---
 
