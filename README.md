@@ -1,4 +1,4 @@
-I build tools to learn how AI agents behave: what an agent may do, how a person can check an action before it runs, what it may remember, and whether it can say what its next action will do. I also build study tools, such as a visual guide to wine for the WSET Level 3 exam.
+Most of my work here keeps a person in charge of AI agents: seeing what a tool call will do before it runs, approving what an agent remembers, setting what it may do without asking, and testing whether it can say what its next action will do. Alongside those are a Magic 8 Ball that answers only when a small model is sure, a skills-matching engine built at a hackathon, a visual study guide for the WSET Level 3 wine exam, and a few small toys.
 
 Everything is MIT-licensed, most of it is tested on every push, and each README says what doesn't work yet.
 
